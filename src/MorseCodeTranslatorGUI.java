@@ -6,7 +6,6 @@ import java.awt.event.ActionListener;
 import java.awt.event.KeyEvent;
 import java.awt.event.KeyListener;
 
-// key listener is used here so that I can listen to key presses (typing)
 public class MorseCodeTranslatorGUI extends JFrame implements KeyListener {
     private MorseCodeController morseCodeController;
 
@@ -15,7 +14,6 @@ public class MorseCodeTranslatorGUI extends JFrame implements KeyListener {
     private JTextArea textInputArea, morseCodeArea;
 
     public MorseCodeTranslatorGUI(){
-        // basically adds text to the title bar
         super("Morse Code Translator");
 
         // sets background color
